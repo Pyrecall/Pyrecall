@@ -19,7 +19,7 @@ pip install pyrecall
 ```
 
 ---
-
+Tip:Install it in a venv
 ## Basic API commands for pyrecall to get started
 
 **This initializes the model(default is Qwen/Qwen2.5-1.5b-Instruct), analyzes and stores all of the models current skills, and then goes through the fine-tuning process**
