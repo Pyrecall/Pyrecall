@@ -73,4 +73,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [CHANGELOG.md](CHANGELOG.md) for more
 
 MIT — [LICENSE](LICENSE)
 
-Contributors: @Arths17, @Sid294, @shreyasgandhe (portions of this codebase were developed with AI assistance)
+Contributors: @Arths17, @Sid294, @shreyasgandhe @marcuschahiulok-collab(portions of this codebase were developed with AI assistance)
